@@ -67,7 +67,7 @@ pip (Python package manager)
 
 ```bash
 # Clone from GitHub
-git clone https://github.com/yourusername/smartbook-ai.git
+git clone https://github.com/PriyanshuMishra86/smartbook-ai.git
 cd smartbook-ai
 
 # Or navigate to your downloaded folder
